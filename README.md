@@ -106,8 +106,8 @@ Use **Find & Replace** (`Ctrl + H`) in VS Code to replace any hex color code acr
 ### E. Add Your GitHub, LinkedIn & Instagram Links
 In `index.html`, search for `social-links` inside the Contact section and replace the placeholder URLs with your real profiles:
 - `https://github.com/YOUR-USERNAME` → Your GitHub profile link
-- `https://www.linkedin.com/in/YOUR-PROFILE` → Your LinkedIn profile link
-- `https://www.instagram.com/YOUR-USERNAME` → Your Instagram profile link
+- `https://www.linkedin.com/in/aman-kaleem-dev/` → Your LinkedIn profile link
+- `https://www.instagram.com/codewithamankaleem` → Your Instagram profile link
 
 ### F. Change the Typing Roles
 Open `script.js` and edit this array near section `4. HERO TYPING ROLE ROTATOR`:
@@ -133,13 +133,13 @@ const roles = [
 5. Under **Branch**, select `main` and `/ (root)`, then click **Save**.
 6. Wait 1–2 minutes and GitHub will give you a live link you can put on your resume!
 
-### Option 2: Netlify Drop (Fastest Beginner Option)
-1. Visit [app.netlify.com/drop](https://app.netlify.com/drop).
+### Option 2: Vercel Drop (Fastest Beginner Option)
+1. Visit (https://amankaleem-portfolio.vercel.app/).
 2. Drag and drop your entire `Aman Portfoli` folder onto the page.
 3. Within seconds, your site will be live on a free URL.
 
 ---
 
 **Built for:** Muhammad Aman (Lahore, Pakistan)  
-**Email:** amanmughal129@gmail.com  
+**Email:** amankaleem1021@gmail.com  
 **Phone:** 0304-6544730
