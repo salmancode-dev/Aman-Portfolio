@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Portfolio of Muhammad Aman — Computer Science student, web developer, and MERN Stack (Node.js, Express.js, MongoDB) & C++/Python learner based in Lahore, Pakistan."
+  />
+  <title>Muhammad Aman | Web Developer &amp; CS Student</title>
+
+  <!-- Google Fonts (falls back cleanly to system fonts if offline) -->
+   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Subtle ambient rim-light glows matching portrait backdrop -->
+  <div class="ambient-glow ambient-glow-1" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow-2" aria-hidden="true"></div>
+
+  <!-- ===================== HEADER / NAVBAR ===================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="Muhammad Aman Home">
+        <span class="brand-mark">MA</span>
+        <span class="brand-text">Aman<span class="accent-dot">.</span></span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a
+          href="assets/Muhammad-Aman-Resume.pdf"
+          class="btn btn-outline btn-sm nav-resume-btn"
+          download="Muhammad-Aman-Resume.pdf"
+        >
+          Resume
+        </a>
+      </nav>
+
+      <!-- Mobile Hamburger Button -->
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="navLinks"
+      >
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile overlay backdrop (closes menu when clicked) -->
+  <div class="nav-backdrop" id="navBackdrop" aria-hidden="true"></div>
+
+  <main>
+    <!-- ===================== HERO SECTION ===================== -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <!-- Hero Text -->
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            Open for Web Dev Internship &bull; Lahore
+          </div>
+
+          <p class="hero-eyebrow">Hello, I'm</p>
+          <h1 class="hero-title">
+            Muhammad <span class="text-gradient">Aman</span>
+          </h1>
+
+          <div class="hero-role-row" aria-live="polite">
+            <span class="role-prefix">&gt;_</span>
+            <span class="typed-role" id="typedRole">Computer Science Student</span>
+            <span class="typing-cursor" aria-hidden="true"></span>
+          </div>
+
+          <p class="hero-description">
+            Motivated and detail-oriented Computer Science student passionate about building
+            responsive web applications with HTML, CSS, JavaScript, and the MERN Stack
+            (Node.js, Express.js, MongoDB), alongside a solid foundation in C++ and Python.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">
+              <span>Let's Connect</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a
+              href="assets/Muhammad-Aman-Resume.pdf"
+              class="btn btn-outline"
+              download="Muhammad-Aman-Resume.pdf"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download Resume</span>
+            </a>
+          </div>
+
+          <!-- Quick contact row -->
+          <div class="hero-meta">
+            <a href="mailto:amankaleem1021@gmail.com" class="meta-chip">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              <span>amankaleem1021@gmail.com</span>
+            </a>
+            <span class="meta-chip">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>Lahore, Pakistan</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- Hero Portrait -->
+        <div class="hero-media reveal reveal-delay">
+          <div class="portrait-frame">
+            <div class="portrait-glow" aria-hidden="true"></div>
+            <div class="portrait-ring" aria-hidden="true"></div>
+            <img
+              src="assets/profile.jpg"
+              alt="Portrait of Muhammad Aman"
+              class="portrait-img"
+              width="440"
+              height="550"
+            />
+            <div class="portrait-badge">
+              <span class="badge-label">Focus</span>
+              <span class="badge-value">MERN &bull; Web Dev</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll down indicator -->
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+        <span class="scroll-line"></span>
+      </a>
+    </section>
+
+    <!-- ===================== ABOUT SECTION ===================== -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-tag">01 / About Me</span>
+          <h2 class="section-title">Building foundations for the <span class="text-gradient">modern web</span></h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card reveal">
+            <h3>Summary &amp; Goal</h3>
+            <p>
+              I am a motivated and detail-oriented Computer Science student currently pursuing my
+              <strong>ADP in Computer Sciences</strong> at the <strong>Virtual University of Pakistan</strong>.
+              With a strong passion for web development and problem-solving, I enjoy creating responsive,
+              user-focused interfaces with clean HTML, CSS, and JavaScript while growing into full-stack
+              development using the <strong>MERN Stack</strong> (<strong>MongoDB</strong>,
+              <strong>Express.js</strong>, and <strong>Node.js</strong>).
+            </p>
+            <p>
+              Alongside web technologies, I have built a solid programming foundation in
+              <strong>C, C++, and Python</strong> through coursework and self-directed learning.
+              I am quick to learn new technologies, adaptable to changing environments, and eager
+              to contribute to a professional team through a <strong>web development internship</strong>.
+            </p>
+          </div>
+
+          <div class="stats-grid reveal reveal-delay">
+            <div class="stat-box">
+              <span class="stat-value">82%</span>
+              <span class="stat-label">Web Dev Course Exam</span>
+              <span class="stat-sub">Peak Solutions Colleges</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-value">71%</span>
+              <span class="stat-label">FSc Pre-Engineering</span>
+              <span class="stat-sub">Punjab Group of Colleges</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-value">3 Mo</span>
+              <span class="stat-label">Focused Web Training</span>
+              <span class="stat-sub">Nov 2024 &ndash; Jan 2025</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-value">2027</span>
+              <span class="stat-label">ADP CS Expected</span>
+              <span class="stat-sub">Virtual University of Pakistan</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SKILLS SECTION ===================== -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-tag">02 / Key Skills</span>
+          <h2 class="section-title">Tools, languages &amp; <span class="text-gradient">strengths</span></h2>
+          <p class="section-subtitle">
+            Filter skills by category to explore my front-end stack, MERN &amp; backend tools,
+            programming fundamentals, and soft skills.
+          </p>
+        </div>
+
+        <!-- Skill Filter Buttons (controlled by script.js) -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter skills">
+          <button class="filter-btn active" type="button" data-skill-filter="all" role="tab" aria-selected="true">All Skills</button>
+          <button class="filter-btn" type="button" data-skill-filter="frontend" role="tab" aria-selected="false">Frontend</button>
+          <button class="filter-btn" type="button" data-skill-filter="mern" role="tab" aria-selected="false">MERN &amp; Backend</button>
+          <button class="filter-btn" type="button" data-skill-filter="programming" role="tab" aria-selected="false">Programming</button>
+          <button class="filter-btn" type="button" data-skill-filter="soft" role="tab" aria-selected="false">Soft Skills</button>
+        </div>
+
+        <!-- Skills Cards Grid -->
+        <div class="skills-grid" id="skillsGrid">
+          <!-- Featured Full-Width Card: MERN Stack -->
+          <article class="skill-card skill-card-featured reveal" data-category="mern">
+            <div class="skill-icon skill-icon-lg" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                <polyline points="2 17 12 22 22 17"></polyline>
+                <polyline points="2 12 12 17 22 12"></polyline>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <div class="skill-top">
+                <h3>MERN Stack</h3>
+                <span class="skill-badge badge-featured">Full-Stack</span>
+              </div>
+              <p>
+                Building end-to-end modern JavaScript web applications connecting front-end UI,
+                REST APIs with Node.js &amp; Express.js, and NoSQL databases with MongoDB.
+              </p>
+              <div class="mern-pills" aria-label="MERN Stack technologies">
+                <span><strong>M</strong> MongoDB</span>
+                <span><strong>E</strong> Express.js</span>
+                <span><strong>R</strong> React</span>
+                <span><strong>N</strong> Node.js</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Frontend -->
+          <article class="skill-card reveal" data-category="frontend">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <div class="skill-top">
+                <h3>HTML</h3>
+                <span class="skill-badge">Frontend</span>
+              </div>
+              <p>Semantic page structure, accessible markup, and clean document layouts.</p>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-category="frontend">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                <path d="M3 9h18"></path>
+                <path d="M9 21V9"></path>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <div class="skill-top">
+                <h3>CSS</h3>
+                <span class="skill-badge">Frontend</span>
+              </div>
+              <p>Flexbox, Grid, custom properties, transitions, and mobile-first media queries.</p>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-category="frontend">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <div class="skill-top">
+                <h3>JavaScript</h3>
+                <span class="skill-badge">Frontend</span>
+              </div>
+              <p>DOM manipulation, event handling, asynchronous logic, and interactive UIs.</p>
+            </div>
+          </article>
+
+          <!-- MERN & Backend -->
+          <article class="skill-card reveal" data-category="mern">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="7" rx="2"></rect>
+                <rect x="2" y="13" width="20" height="7" rx="2"></rect>
+                <line x1="6" y1="7.5" x2="6.01" y2="7.5"></line>
+                <line x1="6" y1="16.5" x2="6.01" y2="16.5"></line>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <div class="skill-top">
+                <h3>Node.js</h3>
+                <span class="skill-badge">Backend</span>
+              </div>
+              <p>JavaScript runtime environment for building scalable server-side applications.</p>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-category="mern">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="18" cy="18" r="3"></circle>
+                <circle cx="6" cy="6" r="3"></circle>
+                <path d="M13 6h3a2 2 0 0 1 2 2v7"></path>
+                <line x1="6" y1="9" x2="6" y2="21"></line>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <div class="skill-top">
+                <h3>Express.js</h3>
+                <span class="skill-badge">Backend</span>
+              </div>
+              <p>Minimal Node.js framework for routing, middleware, and RESTful API endpoints.</p>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-category="mern">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <div class="skill-top">
+                <h3>MongoDB</h3>
+                <span class="skill-badge">Database</span>
+              </div>
+              <p>Document-oriented NoSQL database for storing and querying flexible JSON data.</p>
+            </div>
+          </article>
+
+          <!-- Programming -->
+          <article class="skill-card reveal" data-category="programming">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                <path d="M14.5 9.5a3 3 0 1 0 0 5"></path>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <div class="skill-top">
+                <h3>C Language</h3>
+                <span class="skill-badge">Core</span>
+              </div>
+              <p>Foundational programming logic, loops, functions, arrays, and memory concepts.</p>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-category="programming">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="4 17 10 11 4 5"></polyline>
+                <line x1="12" y1="19" x2="20" y2="19"></line>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <div class="skill-top">
+                <h3>C++ Language</h3>
+                <span class="skill-badge">Core</span>
+              </div>
+              <p>Structured problem solving, object-oriented basics, and console applications.</p>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-category="programming">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                <path d="M2 17l10 5 10-5"></path>
+                <path d="M2 12l10 5 10-5"></path>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <div class="skill-top">
+                <h3>Python Basics</h3>
+                <span class="skill-badge">Basics</span>
+              </div>
+              <p>Readable scripting fundamentals, data types, conditions, and simple logic.</p>
+            </div>
+          </article>
+
+          <!-- Soft Skills -->
+          <article class="skill-card reveal" data-category="soft">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"></circle>
+                <polyline points="12 7 12 12 15 15"></polyline>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <div class="skill-top">
+                <h3>Time Management</h3>
+                <span class="skill-badge">Soft</span>
+              </div>
+              <p>Balancing university coursework, training, and consistent self-learning goals.</p>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-category="soft">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="3"></circle>
+                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <div class="skill-top">
+                <h3>Problem Solving</h3>
+                <span class="skill-badge">Soft</span>
+              </div>
+              <p>Breaking complex tasks into clear, logical steps to debug and deliver solutions.</p>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-category="soft">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <div class="skill-top">
+                <h3>Team Work</h3>
+                <span class="skill-badge">Soft</span>
+              </div>
+              <p>Collaborative mindset with strong communication and openness to feedback.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== EDUCATION & CERTIFICATES SECTION ===================== -->
+    <section class="section education-section" id="education">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-tag">03 / Education &amp; Certificates</span>
+          <h2 class="section-title">Academic <span class="text-gradient">journey</span></h2>
+        </div>
+
+        <div class="timeline">
+          <!-- Item 1 -->
+          <div class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <span class="timeline-date">Nov 2025 &ndash; Aug 2027</span>
+                <span class="timeline-type">Education &bull; Current</span>
+              </div>
+              <h3>ADP in Computer Sciences</h3>
+              <p class="timeline-org">Virtual University of Pakistan</p>
+              <p class="timeline-desc">
+                Currently studying core computer science concepts, programming fundamentals,
+                and modern software development practices.
+              </p>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <span class="timeline-date">Nov 2024 &ndash; Jan 2025</span>
+                <span class="timeline-type type-cert">Certificate</span>
+              </div>
+              <h3>Web Development Training (3 Months)</h3>
+              <p class="timeline-org">Peak Solutions Colleges</p>
+              <p class="timeline-desc">
+                Completed structured Web Development Course covering HTML, CSS, and JavaScript.
+                Maintaining <strong>82%</strong> in examination.
+              </p>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <span class="timeline-date">2022 &ndash; 2024</span>
+                <span class="timeline-type">Education</span>
+              </div>
+              <h3>FSc &ndash; Pre Engineering</h3>
+              <p class="timeline-org">Punjab Group of Colleges</p>
+              <p class="timeline-desc">
+                Built a strong analytical foundation in mathematics and science.
+                Maintaining <strong>71%</strong> marks.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Experience Readiness Banner -->
+        <div class="experience-banner reveal">
+          <div class="experience-banner-content">
+            <span class="section-tag">Experience &amp; Readiness</span>
+            <h3>Eager to contribute through a Web Development Internship</h3>
+            <p>
+              Through academic coursework and self-directed practice, I have gained hands-on
+              experience building web applications with front-end technologies and the MERN Stack
+              (Node.js, Express.js, MongoDB), while strengthening my C++ and Python skills.
+              I'm actively seeking a collaborative internship where I can contribute to real-world,
+              user-focused projects and continue growing as a developer.
+            </p>
+          </div>
+          <a href="#contact" class="btn btn-primary">Discuss an Internship</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT SECTION ===================== -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-heading section-heading-center reveal">
+          <span class="section-tag">04 / Contact</span>
+          <h2 class="section-title">Let's build something <span class="text-gradient">together</span></h2>
+          <p class="section-subtitle">
+            Interested in offering an internship, collaborating on a web project, or just saying hello?
+            Feel free to reach out directly through email or phone.
+          </p>
+        </div>
+
+        <!-- Contact Info Cards (Clean 3-Column Layout) -->
+        <div class="contact-info-grid reveal">
+          <div class="info-card">
+            <div class="info-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </div>
+            <div class="info-body">
+              <span class="info-label">Email</span>
+              <a href="mailto:amankaleem1021@gmail.com" class="info-value">amankaleem1021@gmail.com</a>
+            </div>
+            <button
+              class="copy-btn"
+              type="button"
+              data-copy="amankaleem1021@gmail.com"
+              data-label="Email"
+              aria-label="Copy email address"
+            >
+              Copy
+            </button>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+            </div>
+            <div class="info-body">
+              <span class="info-label">Phone</span>
+              <a href="tel:+923046544730" class="info-value">0304-6544730</a>
+            </div>
+            <button
+              class="copy-btn"
+              type="button"
+              data-copy="0304-6544730"
+              data-label="Phone number"
+              aria-label="Copy phone number"
+            >
+              Copy
+            </button>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <div class="info-body">
+              <span class="info-label">Location</span>
+              <span class="info-value">Lahore, Pakistan</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Direct Action Button -->
+        <div class="contact-cta-row reveal reveal-delay">
+          <a
+            href="assets/Muhammad-Aman-Resume.pdf"
+            class="btn btn-outline"
+            download="Muhammad-Aman-Resume.pdf"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span>Download Resume</span>
+          </a>
+        </div>
+
+        <!-- Social Links (Replace # with your GitHub, LinkedIn & Instagram URLs) -->
+        <div class="social-links reveal reveal-delay" aria-label="Social Media Links">
+          <a
+            href="https://github.com/YOUR-USERNAME"
+            class="social-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub"
+            title="GitHub"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+            </svg>
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/aman-kaleem-dev/"
+            class="social-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn"
+            title="LinkedIn"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/>
+            </svg>
+          </a>
+
+          <a
+            href="https://www.instagram.com/codewithamankaleem/"
+            class="social-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram"
+            title="Instagram"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="#home" class="brand">
+          <span class="brand-mark">MA</span>
+          <span class="brand-text">Muhammad Aman<span class="accent-dot">.</span></span>
+        </a>
+        <p class="footer-copy">
+          &copy; <span id="currentYear">2026</span> Muhammad Aman. Built with plain HTML, CSS &amp; JavaScript.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== TOAST NOTIFICATION ===================== -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- ===================== BACK TO TOP BUTTON ===================== -->
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Main JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
